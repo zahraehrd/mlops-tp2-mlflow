@@ -1,0 +1,37 @@
+{
+  "foret fraude@production": {
+    "f1": 0.8669,
+    "recall": 0.8507,
+    "fraudes_detectees": 114
+  },
+  "logistique, montant brut": {
+    "f1": 0.7407,
+    "recall": 0.6716,
+    "fraudes_detectees": 90
+  },
+  "logistique, log10(montant)": {
+    "f1": 0.8593,
+    "recall": 0.8433,
+    "fraudes_detectees": 113
+  },
+  "arbre profondeur 2 (4 feuilles)": {
+    "f1": 0.2293,
+    "recall": 0.1343,
+    "fraudes_detectees": 18
+  },
+  "arbre profondeur 3 (8 feuilles)": {
+    "f1": 0.5737,
+    "recall": 0.5373,
+    "fraudes_detectees": 72
+  },
+  "arbre profondeur 6 (50 feuilles)": {
+    "f1": 0.751,
+    "recall": 0.709,
+    "fraudes_detectees": 95
+  },
+  "arbre profondeur None (206 feuilles)": {
+    "f1": 0.7556,
+    "recall": 0.7612,
+    "fraudes_detectees": 102
+  }
+}
